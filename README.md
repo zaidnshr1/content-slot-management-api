@@ -102,5 +102,5 @@ npm install
 cp .env.example .env
 npm run start:dev
 ````
-
-Isi seluruh variabel pada `.env` sebelum menjalankan. Swagger tersedia di `http://localhost:3000/docs`.
+Isi seluruh variabel pada `.env` sebelum menjalankan.
+Swagger tersedia di `http://localhost:3000/docs`.
